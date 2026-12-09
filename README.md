@@ -25,9 +25,3 @@
 
 - **Languages & Frameworks:** TypeScript, Next.js, React, Tailwind CSS, Python, Flask, Node.js, SQL
 - **Infra & APIs:** REST APIs, AWS, Cloudflare, Vercel, Google Apps Script
-
-## Links
-
-- **Tools:** [haardik.in/tools](https://www.haardik.in/tools)
-- **Website:** [haardik.in](https://www.haardik.in)
-- **Email:** [contact@haardik.in](mailto:contact@haardik.in)
