@@ -1,49 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270">
-  <defs>
-    <clipPath id="card-clip">
-      <rect x="0" y="0" width="860" height="270" rx="12"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 226" width="860" height="226">
+  <defs><clipPath id="card-clip"><rect x="0" y="0" width="860" height="226" rx="12"/></clipPath></defs>
   <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="860" height="270" fill="#141414"/>
+    <rect x="0" y="0" width="860" height="226" fill="#141414"/>
     <rect x="0" y="0" width="860" height="4" fill="#E50914"/>
-    <rect x="0.5" y="0.5" width="859" height="269" rx="12" fill="none" stroke="#262626" stroke-width="1"/>
-
-    <rect x="32" y="30" width="76" height="76" rx="14" fill="#0A0A0A" stroke="#2A2A2A" stroke-width="1.5"/>
-    <rect x="51" y="46" width="9" height="44" rx="1.5" fill="#B20710"/>
+    <rect x="0.5" y="0.5" width="859" height="225" rx="12" fill="none" stroke="#262626" stroke-width="1"/>
+    <rect x="32" y="30" width="76" height="76" rx="14" fill="#0A0A0A" stroke="#262626" stroke-width="1"/>
+    <rect x="51" y="46" width="9" height="44" rx="1.5" fill="#E50914"/>
     <rect x="80" y="46" width="9" height="44" rx="1.5" fill="#E50914"/>
     <polygon points="51,64 89,64 89,72 51,72" fill="#E50914"/>
     <polygon points="51,64 60,64 60,72" fill="#8C050C"/>
     <polygon points="80,64 89,64 80,72" fill="#FF2A36"/>
-
-    <text x="128" y="45" fill="#E50914" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">H SERIES · FINTECH INFRASTRUCTURE</text>
-    <text x="128" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0.8">HAARDIK MIGLANI</text>
-    <rect x="440" y="54" width="106" height="26" rx="13" fill="#1F1F1F" stroke="#333333" stroke-width="1"/>
-    <text x="493" y="71" text-anchor="middle" fill="#E5E5E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@thehaardik</text>
-
-    <text x="128" y="104" fill="#B3B3B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Technical Program Leader · Generalist · Founder's Office · Delhi, India</text>
-    <text x="128" y="132" fill="#E5E5E5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Connected Banking · Corporate Cards · BBPS &amp; Payouts — shipping banking &amp; payments systems at scale.</text>
-
-    <line x1="32" y1="154" x2="828" y2="154" stroke="#262626" stroke-width="1"/>
-
-    <rect x="32" y="172" width="188" height="68" rx="6" fill="#181818"/>
-    <rect x="32" y="172" width="4" height="68" rx="2" fill="#E50914"/>
-    <text x="48" y="200" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">500+</text>
-    <text x="48" y="222" fill="#A3A3A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Corporates Onboarded</text>
-
-    <rect x="235" y="172" width="188" height="68" rx="6" fill="#181818"/>
-    <rect x="235" y="172" width="4" height="68" rx="2" fill="#E50914"/>
-    <text x="251" y="200" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">₹25Cr+</text>
-    <text x="251" y="222" fill="#A3A3A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Credit Limits Managed</text>
-
-    <rect x="438" y="172" width="188" height="68" rx="6" fill="#181818"/>
-    <rect x="438" y="172" width="4" height="68" rx="2" fill="#E50914"/>
-    <text x="454" y="200" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">20+</text>
-    <text x="454" y="222" fill="#A3A3A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Banking Clients (4 mo)</text>
-
-    <rect x="641" y="172" width="188" height="68" rx="6" fill="#181818"/>
-    <rect x="641" y="172" width="4" height="68" rx="2" fill="#E50914"/>
-    <text x="657" y="200" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">₹43Cr+</text>
-    <text x="657" y="222" fill="#A3A3A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Monthly Payment Volume</text>
+    <text x="128" y="45" fill="#E50914" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">DEVELOPER · BUILDER · HAARDIK.IN/TOOLS</text>
+    <text x="128" y="78" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0.5">HAARDIK MIGLANI</text>
+    <rect x="440" y="54" width="106" height="26" rx="13" fill="#2A0A0C" stroke="#E50914" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="493" y="71" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">@thehaardik</text>
+    <text x="128" y="106" fill="#D4D4D4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Building fast, client-side developer tools, API utilities &amp; automation workflows.</text>
+    <line x1="32" y1="132" x2="828" y2="132" stroke="#262626" stroke-width="1"/>
+    <text x="32" y="164" fill="#E50914" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">STACK</text>
+    <text x="92" y="164" fill="#E5E5E5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">TypeScript · Next.js · React · Python · Flask · Node.js · SQL · Tailwind CSS</text>
+    <text x="32" y="194" fill="#E50914" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FOCUS</text>
+    <text x="92" y="194" fill="#D4D4D4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Developer Utilities · REST APIs · TLS &amp; Crypto Tooling · Workflow Automation</text>
   </g>
 </svg>
