@@ -1,33 +1,19 @@
-<a href="https://www.haardik.in"><img src="./thehaardik-header.svg" width="100%" alt="Haardik Miglani’s developer workbench" /></a>
+<a href="https://www.haardik.in"><img src="./thehaardik-header.svg" width="100%" alt="Haardik Miglani — an animated API request and response" /></a>
 
-# Hi, I’m Haardik.
+## Builder · API integration · Project manager
 
-I build fintech products at Kodo and developer tools for the work around them. A bank integration might start with a cURL request, but it’s only done when the payment reaches the customer’s ledger. I like working on both ends of that problem.
+I build browser tools, connect systems through APIs, and manage projects from the first spec through launch. Many of my tools start with a task I keep repeating by hand.
 
-**[Explore my portfolio →](https://www.haardik.in)**　·　**[Open the tools suite ↗](https://www.haardik.in/tools)**　·　[Email me](mailto:contact@haardik.in)
+[Portfolio ↗](https://www.haardik.in) · [Browse the tools ↗](https://www.haardik.in/tools) · [Get in touch](mailto:contact@haardik.in)
 
-## What I’ve shipped at Kodo
+### On my workbench
 
-| Program | In production |
+| Tool | What you can do |
 | :--- | :--- |
-| Bill payments | Brought BBPS bill payments live, reaching **₹43 Cr+ in monthly volume**. |
-| Connected banking | Connected corporate bank accounts for **20+ clients in four months**. |
-| Accounting integrations | Synced payments to **Tally and Zoho Books** so finance teams could reconcile them in their own ledgers. |
+| [API Runner](https://www.haardik.in/tools/api-runner) | Paste a cURL request, load a dataset, and preview each request before running the batch. |
+| [JSON/CSV Converter](https://www.haardik.in/tools/json-formatter) | Turn spreadsheet rows into JSON for an API, or flatten a response into CSV. |
+| [Document Comparer](https://www.haardik.in/tools/document-comparer) | Put two documents, spreadsheets, or images side by side and see exactly what changed. |
+| [Key & Certificate Matcher](https://www.haardik.in/tools/key-certificate-matcher) | Check whether a TLS certificate pairs with your private key. |
+| [JWT Decoder](https://www.haardik.in/tools/jwt-decoder) | Read a token’s claims and check when it expires. |
 
-[Read the eight Kodo project stories →](https://www.haardik.in/seasons/s03)
-
-## Pick a tool for the job
-
-| When you need to… | Open |
-| :--- | :--- |
-| Run one cURL request against a whole dataset | [API Runner](https://www.haardik.in/tools/api-runner) |
-| Compare two versions of a contract, spreadsheet, or image | [Document Comparer](https://www.haardik.in/tools/document-comparer) |
-| Turn CSV rows into JSON or flatten JSON into a spreadsheet | [JSON/CSV Converter](https://www.haardik.in/tools/json-formatter) |
-| Check whether a private key belongs to a certificate | [Key & Certificate Matcher](https://www.haardik.in/tools/key-certificate-matcher) |
-| Inspect a token’s claims and expiry | [JWT Decoder](https://www.haardik.in/tools/jwt-decoder) |
-
-### Run API Runner locally
-
-My open-source **Python + Flask** app turns a copied cURL request into a repeatable batch. Load a CSV or JSON dataset, preview how each row changes the request, then run the batch when it looks right.
-
-[Get the source and setup instructions →](https://github.com/thehaardik/api-runner)
+Prefer running tools locally? My [open-source API Runner](https://github.com/thehaardik/api-runner) runs on Python and Flask.
