@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="bento-title bento-desc">
+  <title id="bento-title">Flagship Projects by Haardik Miglani</title>
+  <desc id="bento-desc">Visual bento showcase highlighting role-based-agent-skills, api-runner, and the haardik.in browser tools suite.</desc>
+  <defs>
+    <linearGradient id="bento-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0c"/>
+      <stop offset="100%" stop-color="#181410"/>
+    </linearGradient>
+    <style>
+      .bar-anim { animation: bar-breathe 3.2s ease-in-out infinite; }
+      .bar-anim-2 { animation: bar-breathe 3.2s ease-in-out 0.6s infinite; }
+      .bar-anim-3 { animation: bar-breathe 3.2s ease-in-out 1.2s infinite; }
+      @keyframes bar-breathe {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bar-anim, .bar-anim-2, .bar-anim-3 { animation: none; opacity: 0.85; }
+      }
+    </style>
+  </defs>
+
+  <rect width="960" height="250" rx="16" fill="url(#bento-bg)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="248.5" rx="15.25" fill="none" stroke="#2e2924" stroke-width="1.5"/>
+
+  <!-- Card 1: role-based-agent-skills (Flagship wide) -->
+  <g transform="translate(22, 22)">
+    <rect width="380" height="206" rx="12" fill="#131215" stroke="#2e2924"/>
+    <rect x="20" y="20" width="340" height="2" rx="1" fill="#f5b041" opacity="0.8"/>
+    <text x="20" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#f5b041">LATEST SHIP · TYPESCRIPT</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="800" fill="#fafaf9">role-based-agent-skills</text>
+    <text x="20" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">45 token-audited SKILL.md workflows mapped</text>
+    <text x="20" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">to 25 business roles for Claude Code, Cursor,</text>
+    <text x="20" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">Gemini CLI, Codex &amp; Windsurf.</text>
+
+    <!-- Visual Token Audit Bars -->
+    <g transform="translate(20, 162)">
+      <rect x="0" y="0" width="76" height="26" rx="6" fill="#1c1917" stroke="#2e2924"/>
+      <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#f5b041">45 skills</text>
+
+      <rect x="86" y="0" width="76" height="26" rx="6" fill="#1c1917" stroke="#2e2924"/>
+      <text x="98" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#fb923c">25 roles</text>
+
+      <rect x="172" y="8" width="168" height="10" rx="5" fill="#1c1917"/>
+      <rect x="172" y="8" width="132" height="10" rx="5" fill="#f5b041" class="bar-anim"/>
+    </g>
+  </g>
+
+  <!-- Card 2: api-runner -->
+  <g transform="translate(418, 22)">
+    <rect width="256" height="206" rx="12" fill="#131215" stroke="#2e2924"/>
+    <rect x="20" y="20" width="216" height="2" rx="1" fill="#fb923c" opacity="0.8"/>
+    <text x="20" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#fb923c">OPEN SOURCE · FLASK</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="800" fill="#fafaf9">api-runner</text>
+    <text x="20" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">Postman-style bulk API runner.</text>
+    <text x="20" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">Paste cURL, load CSV/JSON, and</text>
+    <text x="20" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">execute verified batch runs.</text>
+
+    <!-- Batch Execution Queue Mini Bars -->
+    <g transform="translate(20, 164)">
+      <rect x="0" y="0" width="216" height="7" rx="3.5" fill="#1c1917"/>
+      <rect x="0" y="0" width="174" height="7" rx="3.5" fill="#fb923c" class="bar-anim-2"/>
+      <rect x="0" y="14" width="216" height="7" rx="3.5" fill="#1c1917"/>
+      <rect x="0" y="14" width="136" height="7" rx="3.5" fill="#f5b041" class="bar-anim-3"/>
+    </g>
+  </g>
+
+  <!-- Card 3: haardik.in/tools -->
+  <g transform="translate(690, 22)">
+    <rect width="248" height="206" rx="12" fill="#131215" stroke="#2e2924"/>
+    <rect x="20" y="20" width="208" height="2" rx="1" fill="#f5b041" opacity="0.8"/>
+    <text x="20" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#f5b041">BROWSER WORKBENCH</text>
+    <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="800" fill="#fafaf9">haardik.in/tools</text>
+    <text x="20" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">10 zero-install web utilities:</text>
+    <text x="20" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">TLS cert matcher, JWT decoder,</text>
+    <text x="20" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#d6d3d1">diff engine &amp; JSON/CSV tools.</text>
+
+    <g transform="translate(20, 162)">
+      <rect x="0" y="0" width="208" height="26" rx="6" fill="#1c1917" stroke="#2e2924"/>
+      <text x="14" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#fafaf9">haardik.in/tools ↗</text>
+    </g>
+  </g>
+</svg>

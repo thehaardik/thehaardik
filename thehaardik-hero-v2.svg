@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Haardik Miglani (@thehaardik) — Orbital API Telemetry</title>
+  <desc id="hero-desc">Animated orbital API routing architecture showing live packets flowing from haardik.in to Agent Skills, API Runner, and TLS/JWT developer tools.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0c"/>
+      <stop offset="100%" stop-color="#181410"/>
+    </linearGradient>
+    <radialGradient id="orbit-glow" cx="72%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#f5b041" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#fb923c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#181410" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5b041"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#3a322a" opacity="0.65"/>
+    </pattern>
+    <path id="route-skills" pathLength="100" d="M 556 164 C 602 164, 614 74, 674 74 L 732 74"/>
+    <path id="route-runner" pathLength="100" d="M 556 164 L 732 164"/>
+    <path id="route-crypto" pathLength="100" d="M 556 164 C 602 164, 614 254, 674 254 L 732 254"/>
+    <path id="route-return" pathLength="100" d="M 904 74 C 926 74, 926 254, 904 254"/>
+    <style>
+      .pkt {
+        stroke-dasharray: 10 110;
+        stroke-dashoffset: 12;
+        animation: flow 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .pkt-2 { animation-delay: 0.7s; }
+      .pkt-3 { animation-delay: 1.4s; }
+      .pkt-ret {
+        stroke-dasharray: 12 108;
+        stroke-dashoffset: 14;
+        animation: flow 3.6s cubic-bezier(0.4, 0, 0.2, 1) 1.9s infinite;
+      }
+      .orbit-ring {
+        transform-origin: 530px 164px;
+        animation: spin 36s linear infinite;
+      }
+      .orbit-ring-rev {
+        transform-origin: 530px 164px;
+        animation: spin-rev 52s linear infinite;
+      }
+      .pulse-node {
+        animation: node-pulse 2.8s ease-in-out infinite;
+      }
+      @keyframes flow {
+        0%, 10% { stroke-dashoffset: 12; }
+        82%, 100% { stroke-dashoffset: -102; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-rev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes node-pulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.9; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pkt, .pkt-2, .pkt-3, .pkt-ret, .orbit-ring, .orbit-ring-rev, .pulse-node {
+          animation: none;
+        }
+        .pkt, .pkt-2, .pkt-3, .pkt-ret { stroke-dashoffset: -44; }
+      }
+    </style>
+  </defs>
+
+  <!-- Main Frame -->
+  <rect width="960" height="330" rx="18" fill="url(#bg-grad)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="17.25" fill="none" stroke="#2e2924" stroke-width="1.5"/>
+
+  <!-- Right-side blueprint & radial aura -->
+  <rect x="468" y="20" width="472" height="290" rx="12" fill="url(#dot-grid)"/>
+  <rect width="960" height="330" rx="18" fill="url(#orbit-glow)"/>
+
+  <!-- Subtle top accent hairline -->
+  <rect x="36" y="0" width="210" height="3" rx="1.5" fill="url(#accent-bar)"/>
+
+  <!-- Left Identity Column -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.8" fill="#f5b041">
+    <line x1="36" y1="42" x2="62" y2="42" stroke="#f5b041" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="74" y="46">@THEHAARDIK</text>
+    <text x="200" y="46" fill="#8a8279" font-weight="500" letter-spacing="0.8">DELHI, IN · 28.61°N</text>
+  </g>
+
+  <!-- Display Name -->
+  <g fill="#fafaf9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" letter-spacing="-2.4">
+    <text x="34" y="128" font-size="66">Haardik</text>
+    <text x="34" y="196" font-size="66">Miglani<tspan fill="#f5b041">.</tspan></text>
+  </g>
+
+  <!-- Role & Focus -->
+  <text x="36" y="232" fill="#d6d3d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    Builder · Fintech APIs · Developer Tools · Project…
+  </text>
+  <text x="36" y="255" fill="#8a8279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+    Shipping token-audited AI agent workflows &amp; batch API…
+  </text>
+
+  <!-- Bottom Verified Telemetry Row -->
+  <g transform="translate(36, 276)">
+    <rect x="0" y="0" width="124" height="34" rx="7" fill="#131215" stroke="#2e2924"/>
+    <text x="12" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f5b041">171</text>
+    <text x="41" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#d6d3d1">commits / yr</text>
+
+    <rect x="134" y="0" width="132" height="34" rx="7" fill="#131215" stroke="#2e2924"/>
+    <text x="146" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fb923c">136d</text>
+    <text x="182" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#d6d3d1">peak streak</text>
+
+    <rect x="276" y="0" width="124" height="34" rx="7" fill="#131215" stroke="#2e2924"/>
+    <text x="288" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#fafaf9">10</text>
+    <text x="311" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#d6d3d1">browser tools</text>
+  </g>
+
+  <!-- Right Orbital API Engine -->
+  <g>
+    <!-- Concentric Orbital Rings around Core Node -->
+    <circle cx="530" cy="164" r="76" fill="none" stroke="#2e2924" stroke-width="1" stroke-dasharray="4 6" class="orbit-ring"/>
+    <circle cx="530" cy="164" r="108" fill="none" stroke="#2e2924" stroke-width="1" opacity="0.55" stroke-dasharray="2 10" class="orbit-ring-rev"/>
+
+    <!-- Base Signal Tracks -->
+    <g fill="none" stroke="#2e2924" stroke-width="2.2" stroke-linecap="round">
+      <use href="#route-skills"/>
+      <use href="#route-runner"/>
+      <use href="#route-crypto"/>
+      <use href="#route-return" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Animated Signal Packets -->
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <use href="#route-skills" stroke="#f5b041" class="pkt"/>
+      <use href="#route-runner" stroke="#fb923c" class="pkt pkt-2"/>
+      <use href="#route-crypto" stroke="#f5b041" class="pkt pkt-3"/>
+      <use href="#route-return" stroke="#fb923c" class="pkt-ret"/>
+    </g>
+
+    <!-- Core Gateway Hub -->
+    <circle cx="530" cy="164" r="36" fill="#f5b041" opacity="0.14" class="pulse-node"/>
+    <rect x="502" y="136" width="56" height="56" rx="14" fill="#f5b041"/>
+    <path d="M 521 155 L 513 164 L 521 173 M 539 155 L 547 164 L 539 173 M 533 151 L 527 177" fill="none" stroke="#171108" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="530" y="211" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#d6d3d1">haardik.in</text>
+
+    <!-- Service Node 1: Agent Skills -->
+    <g transform="translate(732, 46)">
+      <rect width="172" height="56" rx="10" fill="#131215" stroke="#2e2924" stroke-width="1.3"/>
+      <rect x="12" y="14" width="4" height="28" rx="2" fill="#f5b041"/>
+      <text x="25" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#fafaf9">Agent Skills</text>
+      <text x="25" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#8a8279">45 SKILL.md · 25 roles</text>
+    </g>
+
+    <!-- Service Node 2: API Runner -->
+    <g transform="translate(732, 136)">
+      <rect width="172" height="56" rx="10" fill="#131215" stroke="#2e2924" stroke-width="1.3"/>
+      <rect x="12" y="14" width="4" height="28" rx="2" fill="#fb923c"/>
+      <text x="25" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#fafaf9">API Runner</text>
+      <text x="25" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#8a8279">cURL · CSV/JSON batch</text>
+    </g>
+
+    <!-- Service Node 3: TLS & Crypto Tools -->
+    <g transform="translate(732, 226)">
+      <rect width="172" height="56" rx="10" fill="#131215" stroke="#2e2924" stroke-width="1.3"/>
+      <rect x="12" y="14" width="4" height="28" rx="2" fill="#f5b041"/>
+      <text x="25" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#fafaf9">TLS · JWT · Diff</text>
+      <text x="25" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" fill="#8a8279">10 browser utilities</text>
+    </g>
+
+    <!-- Return Telemetry Annotation -->
+    <text x="935" y="164" text-anchor="middle" transform="rotate(90 935 164)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#fb923c" opacity="0.85">200 OK · LIVE</text>
+  </g>
+</svg>
