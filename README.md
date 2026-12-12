@@ -65,19 +65,6 @@ Zero-install utilities crafted for API debugging, data transformation, cryptogra
 
 ---
 
-## Automated Shipping Cadence
-
-<div align="center">
-  <a href="https://github.com/thehaardik">
-    <img src="./thehaardik-contrib-heatmap.svg" width="100%" alt="Automated GitHub contribution heatmap for @thehaardik" />
-  </a>
-  <p>
-    <sub>Updated daily via GitHub Actions (<code>scripts/render_heatmap_svg.py</code>) · <strong>171</strong> contributions · <strong>136-day</strong> peak streak · <strong>146</strong> active days · Best day: <strong>8</strong> (2026-04-03)</sub>
-  </p>
-</div>
-
----
-
 ## Stack & Craft
 
 | Domain | Toolkit |
